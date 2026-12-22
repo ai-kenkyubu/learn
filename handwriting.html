@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="なぞるだけではない美文字練習。1回に1つのコツを意識して、お手本→薄いガイド→ガイドなしと進めます。日本人向け美文字、外国人向けかな・漢字、ハングルの3コース。登録不要、進み具合は端末内だけに保存。">
+<link rel="canonical" href="https://ai-kenkyubu.com/learn/handwriting.html">
+<meta property="og:title" content="美文字道場（Web版）｜1回1コツで書く美文字・ペン字練習｜白黒ラボ">
+<meta property="og:description" content="なぞるだけではない美文字練習。1回に1つのコツを意識して、お手本→薄いガイド→ガイドなしと進めます。日本人向け美文字、外国人向けかな・漢字、ハングルの3コース。登録不要、進み具合は端末内だけに保存。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ai-kenkyubu.com/learn/handwriting.html">
+<meta property="og:site_name" content="AI研究部 学習Lab">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://ai-kenkyubu.com/shirokuro-lab/header.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-kenkyubu.com/shirokuro-lab/header.webp">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"美文字道場（Web版）","url":"https://ai-kenkyubu.com/learn/handwriting.html","applicationCategory":"EducationalApplication","operatingSystem":"Web browser","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"美文字・ペン字の練習アプリ。うまく見える理由（中心線・余白・線の角度と長さ・払いと止め・部首の割合）を1回に1つ意識し、お手本→薄いガイド→ガイドなしの3段階で練習します。日本人向け美文字、外国人向けかな・漢字、ハングルの3コース・15レッスン。ペンタブレット・液晶タブレットのペン入力と筆圧に対応。登録不要で、進み具合は端末内にだけ保存されます。","publisher":{"@type":"Organization","name":"AI研究部","url":"https://ai-kenkyubu.com/"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"美文字道場は無料ですか？登録は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"無料で、登録もログインも要りません。ブラウザで開けばそのまま練習できます。"}},
+{"@type":"Question","name":"どんなコースがありますか？","acceptedAnswer":{"@type":"Answer","text":"日本人向け美文字（かな・漢字・名前や封筒の場面練習）、外国人向けかな・漢字（英語画面、ローマ字と意味つき）、外国人向けハングル（英語画面、字母の組み立てから）の3コース・15レッスンです。"}},
+{"@type":"Question","name":"ペンタブレットや液晶タブレットで使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。ブラウザのPointer Eventsでペンを扱い、筆圧は線の太さに控えめに反映されます。スマホの指やマウスでも同じ練習ができます。"}},
+{"@type":"Question","name":"字の上手さに点数は付きますか？","acceptedAnswer":{"@type":"Answer","text":"機械が字の良し悪しを断定する点数は付けません。お手本を半透明で自分の字に重ねて、ずれている場所を自分の目で比べる方式です。"}}
+]}]}
+</script>
+<title>美文字道場｜無料の美文字・ペン字練習アプリ（かな・漢字・ハングル）｜白黒ラボ</title>
+<style>
+:root{--bg:#f7f7f5;--white:#fff;--black:#171717;--gray:#666;--lime:#E8FF47;--border:#deded9;--accent:#2f6f4e;--orange:#f97316;--orange-deep:#c2410c;--orange-soft:#ffedd5;--peach:#fff1e4;--mint:#e7f5ec}
+*{box-sizing:border-box}html,body{margin:0;padding:0;overflow-x:hidden}
+body{background:var(--bg);color:var(--black);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Hiragino Sans",Meiryo,sans-serif;line-height:1.7;font-size:15px}
+.portal-bar{background:var(--black);padding:10px 16px;font-size:13px;font-weight:800}
+.portal-bar a{color:var(--lime);text-decoration:none;margin-right:14px}
+main{max-width:980px;margin:0 auto;padding:18px 14px 80px}
+h1{font-size:clamp(22px,5vw,34px);line-height:1.35;margin:10px 0 8px}
+.tag{background:var(--black);color:var(--lime);padding:5px 10px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.small{color:var(--gray);font-size:12.5px}
+button{font:inherit;cursor:pointer;border:1px solid var(--black);background:var(--white);color:var(--black);border-radius:10px;padding:12px 16px;min-height:48px;font-weight:700}
+button.primary{background:var(--black);color:var(--lime)}button:disabled{opacity:.45;cursor:default}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.hero-chips span{font-size:12.5px;font-weight:800;color:var(--orange-deep);background:var(--orange-soft);border:1px solid #f5d9bd;border-radius:999px;padding:4px 12px}
+.hero-chips span.bk{color:var(--lime);background:var(--black);border-color:var(--black)}
+.road{display:flex;align-items:center;flex-wrap:wrap;gap:6px;background:var(--white);border:1.5px solid var(--black);border-radius:14px;padding:10px 14px;margin:12px 0 4px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.road .rd-t{font-size:12px;font-weight:800;color:var(--gray);letter-spacing:.06em;margin-right:2px}
+.road .stg{font-size:13.5px;font-weight:800;background:var(--peach);border:1px solid #f5d9bd;border-radius:999px;padding:3px 11px;white-space:nowrap}
+.road .stg small{font-weight:700;color:var(--gray);font-size:11px}
+.road .stg.master{background:var(--black);color:var(--lime);border-color:var(--black)}
+.road .arr{color:var(--orange);font-weight:900}
+.bird-band{position:sticky;top:0;z-index:20;background:linear-gradient(120deg,#ffffff 70%,var(--mint));border:1.5px solid var(--black);border-radius:16px;padding:12px 16px;display:flex;gap:14px;align-items:center;margin:14px 0;box-shadow:0 4px 16px rgba(0,0,0,.10)}
+.bird-band .bird-art{width:64px;height:64px;flex:0 0 64px;font-size:44px;text-align:center;background:#fff;border:1px solid var(--border);border-radius:14px}
+.bird-band .nums{display:flex;gap:16px;flex-wrap:wrap;font-weight:800}.bird-band .nums b{font-size:21px;color:var(--orange-deep)}
+.xpbar{height:12px;background:#eee;border-radius:6px;overflow:hidden;margin-top:5px}.xpbar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--lime));transition:width .4s ease}
+.course-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.course-tabs button{border-radius:14px;border-width:1.5px;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:transform .15s ease}
+.course-tabs button:hover{transform:translateY(-2px)}
+.course-tabs button.on{background:var(--black);color:var(--lime)}
+@media(max-width:560px){.course-tabs{grid-template-columns:1fr}}
+.lesson-list{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.lesson-list button{min-height:52px;min-width:52px;font-size:20px}
+.lesson-list button.on{background:var(--lime)}
+.lesson-list button.done{border-color:var(--accent);box-shadow:inset 0 -4px 0 var(--accent)}
+.card{background:var(--white);border:1px solid var(--border);border-left:6px solid var(--orange);border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 3px 12px rgba(0,0,0,.05)}
+.focus{background:var(--orange-soft);border:1px solid #f5d9bd;border-left:6px solid var(--orange);border-radius:8px;padding:12px 16px;margin:10px 0}
+.focus b{color:var(--orange-deep)}
+.stage-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.stage-row button{border-radius:999px}.stage-row button.on{background:var(--lime);box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.pad-wrap{position:relative;background:#fff;border:1.5px solid var(--black);border-radius:10px;background-image:linear-gradient(90deg,transparent calc(50% - .5px),rgba(23,23,23,.10) 0 calc(50% + .5px),transparent 0),linear-gradient(transparent calc(50% - .5px),rgba(23,23,23,.10) 0 calc(50% + .5px),transparent 0)}
+/* わたしの記録（ステータス） */
+.stat-head{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 14px}
+.stat-head .sh{background:var(--black);color:#fff;border-radius:12px;padding:10px 8px;text-align:center}
+.stat-head .sh .k{font-size:11px;color:#c9c9c0;letter-spacing:.05em}
+.stat-head .sh .v{font-size:22px;font-weight:900;color:var(--lime);line-height:1.25}
+.stat-head .sh .v small{font-size:12px;color:#fff}
+.mbar{height:9px;background:#eee;border-radius:5px;overflow:hidden;margin:4px 0 10px}
+.mbar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--lime))}
+.stat-course{border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin:8px 0}
+@media(max-width:560px){.stat-head{grid-template-columns:repeat(2,1fr)}}
+canvas#pad{width:100%;height:min(62vh,520px);display:block;touch-action:none;border-radius:10px;cursor:crosshair}
+.model-char{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;line-height:1}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.row button{flex:1 1 auto}
+input[type=text],textarea,select{font:inherit;width:100%;border:1.5px solid var(--black);border-radius:10px;padding:12px;background:var(--white);color:var(--black)}
+.fb{background:#fffbe8;border:1px solid var(--border);border-radius:8px;padding:16px;margin:14px 0}
+.howto ol{margin:8px 0;padding-left:22px}
+.howto li{margin:5px 0}
+footer{background:var(--black);color:#ccc;padding:30px 18px;font-size:13px}footer .in{max-width:980px;margin:0 auto}
+.warn{border:1.5px dashed var(--black);border-radius:8px;padding:10px 14px;background:#fff}
+</style></head><body>
+<div class="portal-bar"><a href="https://ai-kenkyubu.com/">AI研究部ポータル</a><a href="./index.html">学習Lab トップ</a><a href="https://ai-kenkyubu.com/shirokuro-lab/tools.html">白黒ラボ 道具棚</a></div>
+<main>
+<span class="tag">学習Lab ・ 道具</span>
+<h1>美文字道場（Web版）</h1>
+<p>なぞるだけでは字は変わりません。この道場では、うまく見える理由（中心線・余白・線の角度と長さ・払いと止め・部首の割合）を<strong>1回に1つだけ</strong>意識して書きます。お手本 → 薄いガイド → ガイドなし、と段階を進め、最後はお手本と自分の字を重ねて<strong>自分で比べます</strong>。機械が字の良し悪しを断定する点数は付けません。</p>
+<p class="warn">✒️ この練習は<strong>タブレット＋ペン</strong>がいちばん向いています。スマホの指でも練習できます。マウスでも同じ練習はできますが、正直なところかなり根気が要ります（細かい線の角度や払いが再現しにくいため）。ペンタブレット・液晶タブレットのペン入力と筆圧に対応しています。</p>
+<div class="hero-chips"><span class="bk">3コース・15レッスン</span><span>ペン・筆圧対応</span><span>1回1つのコツ</span><span>点数で断定しない</span><span>無料・登録なし</span></div>
+<div class="road" aria-label="鳥の育ち方"><span class="rd-t">鳥の育ち方</span><span class="stg">🥚 卵 <small>0 XP</small></span><span class="arr">→</span><span class="stg">🐣 ひな <small>200 XP</small></span><span class="arr">→</span><span class="stg">🦢 成鳥 <small>1,000 XP</small></span><span class="arr">→</span><span class="stg master">🦚 Master <small>2,000 XP</small></span></div>
+
+<section class="card howto" id="howto" aria-label="使い方">
+<p style="font-weight:800;margin-top:0">はじめての方へ（使い方）</p>
+<ol>
+<li><b>コースとレッスンを選ぶ</b> ― 3コース（日本人向け美文字／外国人向け かな・漢字／外国人向け ハングル）からコースを選び、文字のボタンを押してレッスンを選びます。</li>
+<li><b>意識ポイントを1つ確認する</b> ― 各レッスンに「今回の意識ポイント」が1つだけ出ます。まずそれを読みます。</li>
+<li><b>3段階で書く</b> ― ①お手本を見て書く → ②薄いガイドで書く → ③ガイドなしで書く。ペン（筆圧対応）・指・マウスで書けます。</li>
+<li><b>比べて、記録する</b> ― 「お手本と重ねて比べる」で自分の字を確認し、「書けた（記録する）」を押すと、書いた文字数・XP・連続日数が積み上がります。</li>
+<li><b>記録を見る</b> ― 「📊 わたしの記録を見る」で、総XP・レベル・書いた文字数・連続日数・コースごとの終わったレッスン数が見られます。</li>
+<li><b>セーブについて</b> ― 進み具合は自動でこの端末のブラウザに保存されます。ページを閉じて開き直しても、続きから再開できます。ログインは要りません。その代わり、別の端末や別のブラウザには引き継がれません。ブラウザの「サイトデータ」を消すと記録も消えます。</li>
+<li><b>バックアップ（記録を守る）</b> ― 「📊 わたしの記録」の下にある「記録をファイルに保存」で、今の記録をファイル（JSON）に書き出せます。ときどき保存しておくと安心です。</li>
+<li><b>復元・端末を変えるとき</b> ― 同じ場所の「ファイルから復元」で、そのファイルを読み込むと記録が戻ります（今の記録は上書きされます）。別の端末やブラウザで続きをしたいときも、このファイルを持っていけば引き継げます。</li>
+<li><b>家族などと端末を分けるとき</b> ― 画面上の「使う人（プロフィール）」で人を追加（最大4人）して切り替えると、記録が人ごとに分かれて混ざりません。初回は自動で1人分の環境ができているので、選ばなくてもそのまま始められます。プロフィールはこの端末の中だけのもので、別の端末では自動では同じ環境になりません（引き継ぎは上のバックアップファイル経由です）。</li>
+<li><b>困ったとき・意見</b> ― ページ下の<a href="#feedbackBox">フィードバック</a>欄に書けます。いまは送信先フォームの準備中のため、書いた内容はこの端末内に下書きとしてだけ残ります（サーバーへは送られません）。</li>
+</ol>
+</section>
+
+<div class="bird-band"><div class="bird-art" id="birdArt">🥚</div><div style="flex:1">
+<div class="nums"><span>Lv <b id="lv">1</b></span><span>書いた文字 <b id="cnt">0</b></span><span>連続 <b id="streak">0</b>日</span><span>XP <b id="xp">0</b></span></div>
+<div class="xpbar"><i id="xpbar" style="width:0%"></i></div>
+<div class="small" id="birdMsg">鳥があなたの練習を見守っています。</div></div></div>
+
+<div class="card" id="profileBar" aria-label="プロフィール切り替え"></div>
+<div class="row"><button id="btnStatus">📊 わたしの記録を見る</button></div>
+<div class="card" id="statusCard" hidden>
+<h2 style="margin-top:0">わたしの記録</h2>
+<p class="small">この端末に保存されている、あなたの練習記録です（サーバーには送られていません）。</p>
+<div class="stat-head">
+<div class="sh"><div class="k">総XP</div><div class="v" id="stXp">0</div></div>
+<div class="sh"><div class="k">レベル</div><div class="v" id="stLv">1</div></div>
+<div class="sh"><div class="k">書いた文字</div><div class="v" id="stTotal">0<small> 字</small></div></div>
+<div class="sh"><div class="k">連続日数</div><div class="v" id="stStreak">0<small> 日</small></div></div>
+</div>
+<div id="stBird"></div>
+<div id="stCourses"></div>
+<p class="small">※ 日ごとの履歴は保存していないため、日別グラフはありません。連続日数と累計の数字で表示しています。</p>
+<div style="margin-top:14px;border-top:1px solid #eee;padding-top:12px">
+<p style="font-weight:800;margin:0 0 6px">バックアップ（記録をファイルに残す）</p>
+<p class="small" id="bkProfile"></p>
+<p class="small">記録をファイルに保存しておくと、ブラウザのデータを消してしまったときや、別の端末・ブラウザへ移るときに、そのファイルから記録を戻せます。復元すると今の記録は上書きされます。</p>
+<div class="row"><button type="button" id="bkExport">記録をファイルに保存</button><button type="button" id="bkImportBtn">ファイルから復元</button><input type="file" id="bkFile" accept=".json,application/json" hidden></div>
+<p class="small" id="bkMsg"></p>
+</div>
+</div>
+
+<div class="course-tabs" id="courseTabs"></div>
+<div class="small" id="courseDesc"></div>
+<div class="lesson-list" id="lessonList"></div>
+
+<div class="card">
+<div style="font-size:15px;color:var(--gray)" id="lMeta"></div>
+<div style="font-size:26px;font-weight:800" id="lTitle"></div>
+<div class="focus">今回の意識ポイント（1つだけ）：<b id="lFocus"></b></div>
+<p id="lExplain"></p>
+<p><strong>よくある崩れ方：</strong><span id="lMistake"></span></p>
+<p><strong>直し方：</strong><span id="lFix"></span></p>
+<p id="lSimilarWrap"><strong>見分け方・覚え方：</strong><span id="lSimilar"></span></p>
+<div class="stage-row" id="stageRow">
+<button data-stage="0" class="on">① お手本を見て書く</button>
+<button data-stage="1">② 薄いガイドで書く</button>
+<button data-stage="2">③ ガイドなしで書く</button>
+</div>
+<div class="pad-wrap"><div class="model-char" id="modelChar"></div><canvas id="pad"></canvas></div>
+<p class="small">ペンの筆圧は線の太さに控えめに反映されます（取れない環境では一定の太さ）。書く間に画面はスクロール・ズームしません。ホバーでペン位置が分かります。</p>
+<div class="row">
+<button id="btnClear">消す</button>
+<button id="btnOverlay">お手本と重ねて比べる</button>
+<button id="btnDone" class="primary">書けた（記録する）</button>
+</div>
+<div class="small" id="compareNote">「重ねて比べる」は、お手本を半透明で自分の字に重ねます。ずれている場所を自分の目で確かめるための機能で、合っている・間違っているの判定はしません。</div>
+</div>
+
+<div class="card"><h2 style="margin-top:0">自分の名前を練習する（任意）</h2>
+<p>練習したい名前を入れると、その場でお手本表示にだけ使います。<strong>入力した名前は送信も保存もしません</strong>（ページを閉じれば消えます）。</p>
+<input type="text" id="myName" placeholder="例：自分の名前" maxlength="12">
+<div class="row"><button id="btnName">この名前で練習する</button></div></div>
+
+<div class="fb" id="feedbackBox"><h2 style="margin-top:0">フィードバック</h2>
+<p class="small">どのコース・どの文字についての指摘か分かる形で送れます。名前やメールアドレスは要りません（入力欄自体がありません）。</p>
+<label class="small">対象（自動で入ります）</label><input type="text" id="fbTarget" readonly>
+<label class="small">種別</label><select id="fbType"><option>意見・感想</option><option>不具合</option><option>解説の間違い</option><option>文字のお手本への指摘</option><option>その他</option></select>
+<label class="small">内容</label><textarea id="fbBody" rows="4"></textarea>
+<div class="row"><button id="fbSend" class="primary">送信する</button></div>
+<div class="small" id="fbNote"></div></div>
+
+<p class="small">進み具合（XP・連続日数・書いた文字数）は、この端末のブラウザの中だけに保存し、サーバーへ送りません。利用状況の把握のため、個人を特定しない匿名の計測（GoatCounter）で、ページの閲覧数と「コースを選んだ」「書けた」などの操作の回数だけを数えています。名前や書いた内容が送られることはありません。広告はありません。お手本の字形は端末の標準フォントで表示しています（特定の書道家・教材の字形を写したものではありません）。</p>
+
+<section class="card" aria-label="このアプリについて">
+<h2 style="margin-top:0">美文字道場について</h2>
+<p>なぞるだけでは字は変わりにくいので、この道場では「うまく見える理由」を1回に1つだけ意識して書きます。意識するポイントは、中心線・余白・線の角度と長さ・払いと止め・文字ごとのバランス・漢字の部首の割合などです。練習は「お手本を見て書く → 薄いガイドで書く → ガイドなしで書く」の3段階で進み、最後はお手本を半透明で自分の字に重ねて、自分で比べます。機械が字の良し悪しを断定する点数は付けません。</p>
+<h3>コース一覧（3コース・15レッスン）</h3>
+<ul>
+<li>日本人向け美文字（6レッスン）― ひらがな「あ」「き」、漢字「永」「心」、場面練習（名前・封筒の宛名）</li>
+<li>外国人向け かな・漢字（5レッスン、画面は英語）― Hiragana あ・き、Katakana カ、Kanji 山・人（ローマ字と意味つき、初級から）</li>
+<li>外国人向け ハングル（4レッスン、画面は英語）― 字母 ㄱ、母音 ㅏ、音節ブロック 가・나（組み立てから）</li>
+</ul>
+<p>全レッスンに「意識するポイント」「よくある崩れ方と直し方」の解説が付いています。名前・住所・金額・封筒や申込書など、実際に書く場面の練習もあります。</p>
+<h3>使い方と対応環境</h3>
+<ol>
+<li>コースとレッスンを選ぶ。</li>
+<li>今回の意識ポイントを1つ確認して、3段階で書く。</li>
+<li>「お手本と重ねて比べる」で自分の字を確認し、「書けた（記録する）」で記録する。書いた文字数・連続日数・XPが数字で積み上がり、鳥が育ちます。</li>
+<li>「📊 わたしの記録」では、総XP・レベル・書いた文字数・連続日数、鳥の今の姿と次の進化までのXP、コースごとの終わったレッスン数をまとめて見られます。</li>
+</ol>
+<p>タブレット＋ペンがいちばん向いていて、ペンタブレット・液晶タブレットのペン入力と筆圧に対応しています（筆圧は線の太さに控えめに反映）。スマホの指でも練習できます。進み具合はこの端末のブラウザ内にだけ保存され、サーバーへは送られません。</p>
+<h3>よくある質問</h3>
+<p><b>無料ですか？登録は必要ですか？</b><br>無料で、登録もログインも要りません。</p>
+<p><b>自分の名前を練習できますか？</b><br>できます。入力した名前はその場のお手本表示にだけ使い、送信も保存もしません（ページを閉じれば消えます）。</p>
+</section>
+</main>
+<footer><div class="in">AI研究部 学習Lab｜美文字道場（Web版）。登録不要・無料。練習の記録は端末内にのみ保存されます。</div></footer>
+<script data-goatcounter="https://ai-kenkyubu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+const FEEDBACK_FORM_URL = ""; // 語学アプリと同じGoogleフォーム方式。美文字道場専用フォームの entry ID が決まるまで未設定（下書きのみ）
+/* 利用状況の匿名計測（GoatCounterのカスタムイベント）。送るのは操作の種類とコース記号だけで、
+   名前・書いた内容・入力した名前は送らない。失敗してもアプリの動作に影響させない。 */
+function track(ev){let tries=0;(function send(){try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:ev,title:ev,event:true});return}if(++tries<=20)setTimeout(send,500)}catch(e){}})()}
+const COURSES = {
+ jp:{label:"日本人向け 美文字",desc:"かな・漢字・実際に書く場面。日本語画面です。コースは混ざりません。",bird:"🦢",lessons:[
+  {ch:"あ",title:"ひらがな「あ」",focus:"結びの位置を中心より少し右に置く",explain:"「あ」は横線・縦線・結びの3要素。結びが左に寄ると全体が倒れて見えます。まず横線を短く、縦線は少し右寄りに下ろすと骨格が決まります。",mistake:"結びが大きくなりすぎて、文字全体が右下に流れる。",fix:"結びは全体の3分の1までに小さくまとめ、最後の払いは左下へ軽く抜く。",similar:""},
+  {ch:"き",title:"ひらがな「き」",focus:"横線2本の間隔を、下を広く取る",explain:"「き」は横線の間隔が命です。下の間隔を広く取ると安定し、縦線の払いが生きて見えます。",mistake:"横線が等間隔で、のっぺりして見える。",fix:"上の間隔は狭く、下は1.5倍ほど広く。最後の曲線は大きく回さず控えめに。",similar:""},
+  {ch:"永",title:"漢字「永」",focus:"中心線を通す（字の背骨）",explain:"「永」は字の練習の基本と言われる字です。点・横画・縦画・払いが全部入っています。すべての線が中心線の近くを通るよう意識すると、他の字にも効きます。",mistake:"左払いと右払いの長さがそろわず、重心が片方へ寄る。",fix:"先に中心を決め、縦画をその上に。左右の払いは同じ高さから、同じくらいの長さで出す。",similar:""},
+  {ch:"心",title:"漢字「心」",focus:"3つの点の置き方でバランスが決まる",explain:"「心」は寝た形の本体と3点の配分です。点が本体に近すぎると窮屈に、遠すぎると散って見えます。",mistake:"3点が等間隔・一直線に並び、平たく見える。",fix:"真ん中の点を少し高く、左右の点は本体の流れの延長に置くと動きが出る。",similar:""},
+  {ch:"山田花子",title:"場面：名前（見本）",focus:"姓と名の間に小さな余白を残す",explain:"名前は1文字ずつの上手さより、全体の並びで印象が決まります。姓と名の間に半文字分ほどの余白を残すと、読みやすく上品に見えます。これは練習用の架空の見本です。",mistake:"文字同士がくっついて、どこまでが姓か分かりにくい。",fix:"姓と名の境目だけ少し空け、各文字の中心を一直線にそろえる。",similar:""},
+  {ch:"御中",title:"場面：封筒の宛名",focus:"「御中」は小さくせず、宛名より少し控えめに",explain:"封筒では宛名が主役、「御中」は脇役です。ただし小さすぎると失礼に見えるので、宛名の8割ほどの大きさで、中心線をそろえて書きます。",mistake:"「御中」だけ極端に小さい、または行の中心からずれる。",fix:"宛名と中心線をそろえ、大きさは宛名の8割を目安にする。",similar:""}]},
+ jpf:{label:"Japanese for learners",desc:"画面は英語。ひらがな・カタカナ・基本漢字を、ローマ字と意味つきで練習します。",bird:"🦉",lessons:[
+  {ch:"あ",title:"Hiragana あ (a)",focus:"Keep the loop small — about one third of the character",explain:"あ has three parts: a short horizontal line, a vertical line, and a small loop. The loop decides the balance. Romaji: a.",mistake:"The loop grows too big and the character leans to the lower right.",fix:"Finish the loop within the right-lower third, then release the last stroke lightly to the lower left.",similar:"あ comes from the kanji 安. Do not confuse with お (o): お has a small dot-like stroke on the upper right."},
+  {ch:"き",title:"Hiragana き (ki)",focus:"Make the lower gap between the horizontal lines wider",explain:"き is built from horizontal lines and one long curve. Uneven spacing is what makes it look natural. Romaji: ki.",mistake:"Equal spacing makes it look flat and stiff.",fix:"Keep the upper gap narrow and the lower gap about 1.5 times wider.",similar:"き comes from the kanji 幾. Compare さ (sa): さ has one horizontal line fewer in the upper part."},
+  {ch:"カ",title:"Katakana カ (ka)",focus:"The second stroke crosses near the top, not the middle",explain:"カ is two strokes. Where the diagonal crosses the vertical decides the look. Romaji: ka. Meaning when alone: none (sound only); appears in many loanwords.",mistake:"Crossing in the middle makes it look like 力 (power).",fix:"Cross high, and let the diagonal end with a clean stop.",similar:"カ (ka) vs 力 (chikara, 'power'): 力 has a longer sweeping first stroke. Same origin, different finish."},
+  {ch:"山",title:"Kanji 山 — mountain (Beginner)",focus:"The middle vertical is the longest and sits on the centre line",explain:"山 means mountain; reading: やま (yama) / サン (san). Three verticals on one base line, like three peaks.",mistake:"The side verticals are as long as the middle one, so it looks like a comb.",fix:"Middle longest, sides shorter and equal, base line steady and flat.",similar:"Compare 川 (river): 川 has no base line connecting the strokes."},
+  {ch:"人",title:"Kanji 人 — person (Beginner)",focus:"The left stroke is longer — it 'supports' the right one",explain:"人 means person; reading: ひと (hito) / ジン・ニン. Two strokes leaning on each other, like legs standing.",mistake:"Both strokes the same length make it fall to the right.",fix:"Start the left stroke higher, sweep it longer; the right stroke starts on the left stroke and stops firmly.",similar:"Compare 入 (to enter): in 入 the right stroke is longer and starts above the left."}]},
+ kr:{label:"Hangul for learners",desc:"画面は英語。字母（子音＋母音）の組み立てから、音節ブロックの形を練習します。",bird:"🦅",lessons:[
+  {ch:"ㄱ",title:"Jamo ㄱ (g/k)",focus:"Two clean corners — draw it like a squared corner, not a curve",explain:"ㄱ is the first consonant. Hangul letters are built to fit a square block. Sharp corners are the point.",mistake:"Rounding the corner makes it look like a Latin C.",fix:"Horizontal line, then turn down at a right angle and stop.",similar:"ㄱ + vowel ㅏ makes 가. Letters are never written alone in real words — they combine into syllable blocks."},
+  {ch:"ㅏ",title:"Vowel ㅏ (a)",focus:"The short branch sticks out to the right from the upper half",explain:"ㅏ is a vertical line with a short branch. The branch position tells ㅏ apart from ㅓ.",mistake:"Branch in the middle or to the left — that changes the vowel.",fix:"Long vertical first, branch to the right, slightly above the middle.",similar:"ㅏ (a, branch right) vs ㅓ (eo, branch left). Mirror images, different sounds."},
+  {ch:"가",title:"Syllable block 가 (ga)",focus:"Consonant left, vowel right — split the square in two halves",explain:"가 = ㄱ + ㅏ in one square block. Every Hangul syllable fills a square: initial consonant, vowel, and sometimes a final consonant below.",mistake:"Writing ㄱ and ㅏ as two separate letters side by side, too far apart.",fix:"Shrink ㄱ into the left half, ㅏ into the right half, both touching the same square.",similar:"If the syllable starts with a vowel sound, use ㅇ as a silent placeholder: 아 (a)."},
+  {ch:"나",title:"Syllable block 나 (na)",focus:"ㄴ keeps its corner even when squeezed into the left half",explain:"나 = ㄴ + ㅏ. The consonant compresses but must not lose its shape.",mistake:"ㄴ collapses into a plain vertical line when compressed.",fix:"Keep the bottom horizontal of ㄴ visible, even in the narrow left half.",similar:"나 (na) vs 내 (nae): the vowel gains one more short branch."}]}
+};
+let cur="jp", li=0, stage=0;
+/* プロフィール（使う人ごとの環境）。初回は自動で1人分が作られ、そのまま始められる。
+   同じ端末を家族などで共有するときは人を追加して切り替え、記録が混ざらないようにする。
+   呼び名は本名でなくてよい任意の呼び名で、サーバーには送らない（この端末の中だけ）。 */
+const PICONS=["🦢","🦉","🦅","🐧","🐦","🐤"];const MAXP=4;
+function newProf(name,icon,data){return{id:"p"+Date.now().toString(36)+Math.floor(Math.random()*9999),name,icon,data:data||{"xp":0,"total":0,"streak":0,"last":"","done":{}}}}
+function validData(d){return d&&typeof d==="object"&&!Array.isArray(d)&&typeof d.xp==="number"&&typeof d.total==="number"&&d.done&&typeof d.done==="object"&&!Array.isArray(d.done)}
+function loadStore(){try{const s=JSON.parse(localStorage.getItem("biji-web")||"null");
+  if(s&&Array.isArray(s.profiles)&&s.profiles.length){s.profiles.forEach(pr=>{if(!validData(pr.data))pr.data={"xp":0,"total":0,"streak":0,"last":"","done":{}};if(!pr.name)pr.name="わたし";if(!pr.icon)pr.icon="🦢"});
+   if(!s.profiles.some(pr=>pr.id===s.active))s.active=s.profiles[0].id;return s}
+  if(s&&typeof s.xp==="number"&&typeof s.total==="number"){if(!s.done||typeof s.done!=="object")s.done={};if(typeof s.streak!=="number")s.streak=0;if(typeof s.last!=="string")s.last="";const pr=newProf("わたし","🦢",s);return{profiles:[pr],active:pr.id}}}catch(e){}
+ const pr=newProf("わたし","🦢");return{profiles:[pr],active:pr.id}}
+let store=loadStore();
+function activeProf(){return store.profiles.find(pr=>pr.id===store.active)||store.profiles[0]}
+let S=activeProf().data;
+function save(){try{localStorage.setItem("biji-web",JSON.stringify(store))}catch(e){}}
+save();
+function renderProfiles(){const bar=document.getElementById("profileBar");if(!bar)return;bar.innerHTML="";
+ const head=document.createElement("div");head.innerHTML="<b>使う人（プロフィール）</b> <span class='small'>初回は自動で1人分の環境ができています。同じ端末を家族などで分けるときは、人を追加して切り替えてください。記録は人ごとに分かれます。呼び名は本名でなくて構いません。</span>";bar.appendChild(head);
+ const row=document.createElement("div");row.className="row";row.style.marginTop="8px";
+ store.profiles.forEach(pr=>{const b=document.createElement("button");b.type="button";b.textContent=pr.icon+" "+pr.name;if(pr.id===store.active)b.className="primary";b.onclick=()=>switchProfile(pr.id);row.appendChild(b)});
+ if(store.profiles.length<MAXP){const add=document.createElement("button");add.type="button";add.textContent="＋ 人を追加";add.onclick=addProfile;row.appendChild(add)}
+ const ren=document.createElement("button");ren.type="button";ren.textContent="✏️ 呼び名を変える";ren.onclick=renameProfile;row.appendChild(ren);
+ bar.appendChild(row)}
+function switchProfile(id){if(id===store.active)return;store.active=id;S=activeProf().data;save();renderProfiles();renderAll()}
+function addProfile(){const raw=window.prompt("追加する人の呼び名を入れてください（本名でなくて構いません）","");if(raw===null)return;
+ const name=raw.trim().slice(0,12)||("つかう人"+(store.profiles.length+1));
+ const pr=newProf(name,PICONS[store.profiles.length%PICONS.length]);store.profiles.push(pr);store.active=pr.id;S=pr.data;save();renderProfiles();renderAll()}
+function renameProfile(){const pr=activeProf();const raw=window.prompt("このプロフィールの呼び名",pr.name);if(raw===null)return;
+ const name=raw.trim().slice(0,12);if(!name)return;pr.name=name;save();renderProfiles();if(!document.getElementById("statusCard").hidden)renderStatus()}
+function today(){return new Date().toISOString().slice(0,10)}
+function birdMsg(){const el=document.getElementById("birdMsg");const d=new Date(Date.now()-864e5).toISOString().slice(0,10);
+ if(S.last && S.last<d && S.total>0){el.textContent=`おかえりなさい。${S.streak}日続いた記録は消えません。今日の1文字から、また一緒に積みましょう。`}
+ else if(S.total>0){el.textContent=`今日はここまで${S.total}文字書きました。連続${S.streak}日目です。あと少しで次のレベルです。`}
+ else{el.textContent="鳥があなたの練習を見守っています。最初の1文字を書いてみましょう。"}}
+function renderStats(){document.getElementById("cnt").textContent=S.total;document.getElementById("streak").textContent=S.streak;document.getElementById("xp").textContent=S.xp;
+ const lv=Math.min(15,Math.floor(S.xp/200)+1);document.getElementById("lv").textContent=lv;document.getElementById("xpbar").style.width=((S.xp%200)/2)+"%";
+ document.getElementById("birdArt").textContent=S.xp>=2000?"🦚":S.xp>=1000?(COURSES[cur].bird):S.xp>=200?"🐣":"🥚";birdMsg()}
+function renderCourses(){const t=document.getElementById("courseTabs");t.innerHTML="";Object.keys(COURSES).forEach(k=>{const b=document.createElement("button");b.textContent=COURSES[k].bird+" "+COURSES[k].label;if(k===cur)b.className="on";b.onclick=()=>{track("learn/hand/course/"+k);cur=k;li=0;renderAll()};t.appendChild(b)});
+ document.getElementById("courseDesc").textContent=COURSES[cur].desc;
+ const l=document.getElementById("lessonList");l.innerHTML="";COURSES[cur].lessons.forEach((x,i)=>{const b=document.createElement("button");b.textContent=x.ch.length>2?"場":x.ch;b.title=x.title;if(i===li)b.className="on";if(S.done[cur+i])b.classList.add("done");b.onclick=()=>{track("learn/hand/lesson-select/"+cur);li=i;renderAll()};l.appendChild(b)})}
+function renderLesson(){const x=COURSES[cur].lessons[li];document.getElementById("lTitle").textContent=x.title;document.getElementById("lMeta").textContent=COURSES[cur].label+" ・ レッスン "+(li+1)+" / "+COURSES[cur].lessons.length;
+ document.getElementById("lFocus").textContent=x.focus;document.getElementById("lExplain").textContent=x.explain;document.getElementById("lMistake").textContent=x.mistake;document.getElementById("lFix").textContent=x.fix;
+ const sw=document.getElementById("lSimilarWrap");if(x.similar){sw.style.display="";document.getElementById("lSimilar").textContent=x.similar}else{sw.style.display="none"}
+ setStage(stage,x);updateFbTarget()}
+function setStage(s,x){stage=s;document.querySelectorAll("#stageRow button").forEach(b=>b.classList.toggle("on",+b.dataset.stage===s));
+ const m=document.getElementById("modelChar");m.textContent=x?x.ch:document.getElementById("modelChar").textContent;
+ m.style.fontSize=(m.textContent.length>2?"90px":"240px");
+ m.style.color=s===0?"rgba(23,23,23,.88)":s===1?"rgba(23,23,23,.18)":"rgba(23,23,23,0)";
+ m.style.webkitTextStroke=s===1?"1px rgba(23,23,23,.25)":"";clearPad()}
+function updateFbTarget(){const x=COURSES[cur].lessons[li];document.getElementById("fbTarget").value=COURSES[cur].label+" / "+x.title}
+function renderAll(){renderCourses();renderLesson();renderStats();if(!document.getElementById("statusCard").hidden)renderStatus()}
+function birdStage(){if(S.xp>=2000)return{emoji:"🦚",name:"Master（孔雀）",next:null};if(S.xp>=1000)return{emoji:COURSES[cur].bird,name:"成鳥",next:2000};if(S.xp>=200)return{emoji:"🐣",name:"ひな",next:1000};return{emoji:"🥚",name:"卵",next:200}}
+function renderStatus(){const bkP=document.getElementById("bkProfile");if(bkP)bkP.textContent="これは今選んでいるプロフィール「"+activeProf().icon+" "+activeProf().name+"」の記録です。保存も復元も、このプロフィールだけが対象です（ほかの人の記録には触れません）。";
+document.getElementById("stXp").textContent=S.xp;
+ document.getElementById("stLv").textContent=Math.min(15,Math.floor(S.xp/200)+1);
+ document.getElementById("stTotal").innerHTML=S.total+"<small> 字</small>";
+ document.getElementById("stStreak").innerHTML=S.streak+"<small> 日</small>";
+ const bs=birdStage();const lvLeft=200-(S.xp%200);
+ document.getElementById("stBird").innerHTML="<p style='font-size:17px;margin:6px 0'><span style='font-size:34px'>"+bs.emoji+"</span> <b>今の鳥："+bs.name+"</b></p>"
+  +"<p class='small' style='margin:2px 0'>"+(bs.next?("次の姿まであと "+(bs.next-S.xp)+" XP"):"いちばん上の姿に到達しています")+" ／ 次のレベルまであと "+(Math.floor(S.xp/200)+1>=15?"―（Lv上限）":lvLeft+" XP")+" ／ 最終練習日 "+(S.last||"まだ")+"</p>"
+  +"<div class='mbar'><i style='width:"+((S.xp%200)/2)+"%'></i></div>";
+ const counts={};Object.keys(COURSES).forEach(k=>counts[k]=0);
+ Object.keys(S.done).forEach(key=>{const m=key.match(/^(jpf|jp|kr)(\d+)$/);if(m&&S.done[key])counts[m[1]]++});
+ document.getElementById("stCourses").innerHTML=Object.keys(COURSES).map(k=>{const c=COURSES[k];const n=counts[k];const pct=Math.round(n/c.lessons.length*100);
+  return "<div class='stat-course'><b>"+c.bird+" "+c.label+"</b><br><span class='small'>終わったレッスン "+n+" / "+c.lessons.length+"</span><div class='mbar'><i style='width:"+pct+"%'></i></div></div>"}).join("")}
+document.getElementById("btnStatus").onclick=()=>{const card=document.getElementById("statusCard");card.hidden=!card.hidden;if(!card.hidden)track("learn/hand/status-view");if(!card.hidden){renderStatus();card.scrollIntoView({behavior:"smooth",block:"start"})}document.getElementById("btnStatus").textContent=card.hidden?"📊 わたしの記録を見る":"📊 わたしの記録を閉じる"};
+document.querySelectorAll("#stageRow button").forEach(b=>b.onclick=()=>setStage(+b.dataset.stage,COURSES[cur].lessons[li]));
+/* Canvas: Pointer Events, pressure, DPR */
+const pad=document.getElementById("pad"),ctx=pad.getContext("2d");let drawing=false,last=null;
+function fitPad(){const r=pad.getBoundingClientRect(),d=window.devicePixelRatio||1;const img=pad.width?ctx.getImageData(0,0,pad.width,pad.height):null;
+ pad.width=r.width*d;pad.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);ctx.lineCap="round";ctx.lineJoin="round";ctx.strokeStyle="#171717";if(img){const c=document.createElement("canvas");c.width=img.width;c.height=img.height;c.getContext("2d").putImageData(img,0,0);ctx.drawImage(c,0,0,r.width,r.height)}}
+function clearPad(){ctx.clearRect(0,0,pad.width,pad.height)}
+pad.addEventListener("pointerdown",e=>{drawing=true;last={x:e.offsetX,y:e.offsetY};pad.setPointerCapture(e.pointerId)});
+pad.addEventListener("pointermove",e=>{if(!drawing||!last)return;const p=e.pressure>0?e.pressure:0.5;ctx.lineWidth=1.5+p*5;ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(e.offsetX,e.offsetY);ctx.stroke();last={x:e.offsetX,y:e.offsetY}});
+["pointerup","pointercancel","pointerleave"].forEach(ev=>pad.addEventListener(ev,()=>{drawing=false;last=null}));
+document.getElementById("btnClear").onclick=clearPad;
+let overlayOn=false;document.getElementById("btnOverlay").onclick=()=>{overlayOn=!overlayOn;if(stage===2){const m=document.getElementById("modelChar");m.style.color=overlayOn?"rgba(47,111,78,.45)":"rgba(23,23,23,0)"}else if(overlayOn){setStage(1,COURSES[cur].lessons[li])}};
+document.getElementById("btnDone").onclick=()=>{track("learn/hand/lesson-done/"+cur);const t=today();if(S.last!==t){S.streak=(S.last===new Date(Date.now()-864e5).toISOString().slice(0,10))?S.streak+1:1;S.last=t}
+ S.total++;S.xp+=10;S.done[cur+li]=1;save();renderAll()};
+document.getElementById("btnName").onclick=()=>{const v=document.getElementById("myName").value.trim();if(!v)return;const m=document.getElementById("modelChar");m.textContent=v;m.style.fontSize="90px";m.style.color="rgba(23,23,23,.88)";stage=0;document.querySelectorAll("#stageRow button").forEach(b=>b.classList.toggle("on",+b.dataset.stage===0));clearPad();document.getElementById("compareNote").textContent="名前のお手本を表示しました。この名前は送信も保存もしていません。"};
+/* バックアップ（書き出し・復元）。形式が違う/壊れたファイルは受け付けず、今の記録は壊さない。 */
+function bkDateStr(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+document.getElementById("bkExport").onclick=()=>{const payload={app:"learn-lab-handwriting",version:1,exportedAt:new Date().toISOString(),key:"biji-web",profile:{name:activeProf().name,icon:activeProf().icon},data:S};
+ const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const a=document.createElement("a");
+ a.href=URL.createObjectURL(blob);a.download="handwriting-backup-"+bkDateStr()+".json";document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ document.getElementById("bkMsg").textContent="プロフィール「"+activeProf().name+"」の記録をファイルに保存しました（"+a.download+"）。"};
+const bkFileEl=document.getElementById("bkFile");
+document.getElementById("bkImportBtn").onclick=()=>bkFileEl.click();
+function validBijiState(d){return d&&typeof d==="object"&&!Array.isArray(d)&&typeof d.xp==="number"&&typeof d.total==="number"&&d.done&&typeof d.done==="object"&&!Array.isArray(d.done)}
+bkFileEl.addEventListener("change",()=>{const f=bkFileEl.files&&bkFileEl.files[0];bkFileEl.value="";if(!f)return;
+ const msg=document.getElementById("bkMsg");const reader=new FileReader();
+ reader.onload=()=>{let data=null;try{const parsed=JSON.parse(String(reader.result));
+   if(parsed&&parsed.app==="learn-lab-handwriting"&&validBijiState(parsed.data))data=parsed.data;else if(validBijiState(parsed))data=parsed;}catch(e){data=null}
+  if(!data){msg.textContent="このファイルは美文字道場のバックアップではないか、壊れているため読み込めませんでした。今の記録はそのままです。";return}
+  if(!window.confirm("復元先は今選んでいるプロフィール「"+activeProf().name+"」です。このファイルの記録で復元しますか？ 今の記録は上書きされます。")){msg.textContent="復元をやめました。今の記録はそのままです。";return}
+  S=data;if(typeof S.streak!=="number")S.streak=0;if(typeof S.last!=="string")S.last="";activeProf().data=S;save();renderAll();
+  document.getElementById("bkMsg").textContent="プロフィール「"+activeProf().name+"」に復元しました。記録がファイルの内容に戻りました。"};
+ reader.onerror=()=>{msg.textContent="ファイルを読み込めませんでした。今の記録はそのままです。"};
+ reader.readAsText(f)});
+/* Feedback */
+const fbNote=document.getElementById("fbNote");
+if(!FEEDBACK_FORM_URL){fbNote.textContent="送信先フォームは準備中です。今は送信されず、書いた内容はこの端末内に下書きとしてだけ残ります。"}
+document.getElementById("fbSend").onclick=()=>{track("learn/hand/feedback-click");const target=document.getElementById("fbTarget").value,type=document.getElementById("fbType").value,body=document.getElementById("fbBody").value;
+ if(!FEEDBACK_FORM_URL){localStorage.setItem("biji-fb-draft",JSON.stringify({target,type,body}));fbNote.textContent="送信先が未設定のため、下書きとしてこの端末内にだけ保存しました（サーバーへは送っていません）。";return}
+ window.open(FEEDBACK_FORM_URL+"?usp=pp_url","_blank")};
+window.addEventListener("resize",fitPad);fitPad();renderProfiles();renderAll();
+</script></body></html>
